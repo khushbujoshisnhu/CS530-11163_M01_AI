@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-02-16T00:30:15.875674",
+    "tool": "GitHub Copilot",
+    "framework": "SIMPLE",
+    "prompt": "Act as a prompt-engineering tutor. What is the SCREAM framework? Provide a concise definition.",
+    "response": "SCREAM is a mnemonic some practitioners use to structure prompts. It generally encourages specifying the task, context, role, examples, audience, and formatting/mode.",
+    "reflection": "Too brief and generic; lacks structure and details."
+  },
+  {
+    "timestamp": "2026-02-16T00:30:15.875717",
+    "tool": "GitHub Copilot",
+    "framework": "SIMPLE",
+    "prompt": "You are a prompt-engineering tutor (role). Context: graduate AI course journal. Goal: explain the SCREAM framework for prompting. Output: bullet list expanding each letter with 1 line each, then a 3-step mini template. Length: under 120 words.",
+    "response": "SCREAM:\n- S \u2014 State the specific task.\n- C \u2014 Clarify context and constraints.\n- R \u2014 Choose a role/persona.\n- E \u2014 Provide examples/evidence expectations.\n- A \u2014 Define audience and acceptance criteria.\n- M \u2014 Specify modality/format and mechanics.\nTemplate: 1) Task + Context, 2) Role + Examples, 3) Audience + Format.",
+    "reflection": "Better: clear expansion + template, within limits."
+  },
+  {
+    "timestamp": "2026-02-16T00:30:15.875749",
+    "tool": "GitHub Copilot",
+    "framework": "SIMPLE",
+    "prompt": "Same setup. Add a concrete example prompt applying SCREAM to: 'summarize a research paper for executives' in 80-120 words.",
+    "response": "Example (SCREAM): Task: Summarize the attached paper. Context: genAI risk overview, 22 pages. Role: Analyst. Examples/Evidence: cite 3 key stats. Audience & Acceptance: C-suite, 5 bullet max, no jargon. Modality/Mechanics: bullets, 100-120 words, include 1 risk, 1 opportunity, 1 action.",
+    "reflection": "Usable, shows the framework in action."
+  }
+]
